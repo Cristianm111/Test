@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mudanzas Confiables - Servicio de Mudanzas en Colombia</title>
+    <meta
+      name="description"
+      content="Mudanzas Confiables ofrece servicios de mudanzas locales y nacionales en Colombia. Garantizamos la seguridad y protección de tus pertenencias."
+    />
+    <meta
+      name="keywords"
+      content="mudanzas, mudanzas Colombia, mudanzas Manizales, transporte seguro, logística para mudanzas"
+    />
+    <meta property="og:title" content="Mudanzas Confiables" />
+    <meta
+      property="og:description"
+      content="Servicios de mudanzas locales y nacionales en Colombia."
+    />
+    <meta property="og:image" content="./logo.jfif" />
+    <meta property="og:url" content="https://tu-sitio-web.com" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="./logo.jfif" type="image/x-icon" />
+  </head>
+
+  <script>
+    window.addEventListener("scroll", function () {
+      var navbar = document.querySelector(".navbar");
+      if (window.scrollY > 50) {
+        navbar.classList.add("shrink");
+      } else {
+        navbar.classList.remove("shrink");
+      }
+    });
+    function toggleChatOptions() {
+      var chatOptions = document.getElementById("chatOptions");
+      if (
+        chatOptions.style.display === "none" ||
+        chatOptions.style.display === ""
+      ) {
+        chatOptions.style.display = "flex";
+      } else {
+        chatOptions.style.display = "none";
+      }
+    }
+
+    function sendMessage() {
+      var phoneNumber = "3043583556";
+      var userMessage = document.getElementById("userMessage").value;
+      if (userMessage.trim() !== "") {
+        var url =
+          "https://wa.me/" +
+          phoneNumber +
+          "?text=" +
+          encodeURIComponent(userMessage);
+        window.open(url, "_blank");
+      }
+    }
+
+    function toggleMenu() {
+      document.querySelector(".navbar").classList.toggle("show-menu");
+    }
+
+    function call() {
+      window.location.href = "tel:+3043583556";
+    }
+  </script>
+
+  <body>
+    <header class="navbar">
+      <div class="navbar-header">
+        <img src="./logo.jfif" alt="Logo" />
+        <button class="hamburger-menu" onclick="toggleMenu()">☰</button>
+      </div>
+      <div class="nav-links">
+        <a href="#section">Inicio</a>
+        <a href="#section2">Conocenos</a>
+        <a href="#section3">Servicios</a>
+        <a href="#section4">Adicionales</a>
+        <a href="#section5">Contacto</a>
+      </div>
+    </header>
+
+    <button class="call-button" onclick="call()">
+      <img src="./tel.png " alt="Llamar" />
+    </button>
+
+    <section id="section" class="section">
+      <div class="left-side">
+        <div class="highlight-box">
+          <h1>Mudanzas Confiables</h1>
+          <p>
+            Con
+            <span style="font-family: 'Cooper Black', sans-serif">
+              Mudanzas Confiables</span
+            >, tendrás la tranquilidad de que tus elementos e inmuebles estarán
+            perfectamente protegidos.
+          </p>
+          <a href="#section3"><button>Conócenos</button></a>
+        </div>
+      </div>
+      <div class="right-side">
+        <p>
+          <span class="service">Servicio De</span>
+          <span class="mudanzas">Mudanzas Confiables</span>
+        </p>
+        <div class="icon-text">
+          <img src="./casa.png" alt="Icono 1" />
+          <span>Mudanzas Locales</span>
+        </div>
+        <div class="icon-text">
+          <img src="./ubicacion.png" alt="Icono 2" />
+          <span>Mudanzas Nacionales</span>
+        </div>
+        <div class="icon-text">
+          <img src="./movimiento.png" alt="Icono 3" />
+          <span>Logística Para Alturas</span>
+        </div>
+        <div class="icon-text">
+          <img src="./dedo_arriba.png" alt="Icono 4" />
+          <span>Transporte Seguro</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="short-section">
+      <p>
+        Mudanzas
+        <span style="font-family: 'Cooper Black', sans-serif">Confiables</span>
+        es una compañía especializada en servicios de
+        <span style="font-family: 'Cooper Black', sans-serif; color: red"
+          >mudanzas en Manizales y toda Colombia</span
+        >, cuenta con un amplio equipo de profesionales en logística, encargado
+        de mantener tus elementos en las mejores condiciones.
+      </p>
+      <button
+        onclick="window.location.href='#section5'"
+        style="border: 2px solid #000; background-color: #fff; color: #000"
+      >
+        Cotiza ya
+      </button>
+    </section>
+
+    <section id="section2" class="section2">
+      <div class="left-side2">
+        <img src="./images.jpg" alt="Imagen de muestra" />
+      </div>
+      <div class="right-side2">
+        <h2>
+          Tus <span class="highlight-text">mudanzas</span> con la tranquilidad y
+          seguridad que esperas de profesionales
+        </h2>
+        <div class="column-wrapper">
+          <div class="text-column">
+            <p>
+              Con Mudanzas Confiables, tienes la posibilidad de seleccionar y
+              adaptar tu mudanza, ya sea a nivel nacional o local. No importa el
+              tipo de objetos que necesites trasladar, contamos con diversas
+              opciones para satisfacer tus requerimientos, garantizando una
+              experiencia cómoda y segura.
+            </p>
+          </div>
+          <div class="text-column">
+            <p>
+              Aprovecha al máximo tu tiempo libre mientras el equipo de Mudanzas
+              confiables se ocupa de todo. Desde la desinstalación e instalacion
+              de muebles, televisores y demas, contamos con embalaje y
+              proteccion de sus enseres nos aseguramos de que tu mudanza sea una
+              experiencia agradable y sin complicaciones.
+            </p>
+          </div>
+        </div>
+        <div class="cotiza-button-container">
+          <a href="#section5" class="cotiza-button">Cotiza ya</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="section3" class="section">
+      <div class="section-content">
+        <h2 class="section-title">Nuestros servicios</h2>
+
+        <div class="card-container">
+          <div class="card">
+            <img src="./card1.jfif" alt="Imagen de muestra" />
+            <p>
+              En Mudanzas Confiables, nos encargamos de cada detalle de tu
+              mudanza local, anticipándonos a todas tus necesidades. Así, te
+              ofrecemos un servicio completamente personalizado y garantizado
+              para que tu mudanza sea tan única como tú.
+            </p>
+            <div class="btn-container">
+              <a href="#section5" class="btn">Cotiza ya</a>
+            </div>
+          </div>
+          <div class="card">
+            <img src="./card2.jfif" alt="Imagen de muestra" />
+            <p>
+              En Mudanzas Confiables, ofrecemos procedimientos de alta calidad
+              para asegurar un control riguroso en cada fase de tu mudanza a
+              nivel nacional. Así, proporcionamos a nuestros clientes la
+              seguridad y confianza que necesitan.
+            </p>
+            <div class="btn-container">
+              <a href="#section5" class="btn">Cotiza ya</a>
+            </div>
+          </div>
+          <div class="card">
+            <img src="./card3.jfif" alt="Imagen de muestra" />
+            <p>
+              Mudanzas Manizales - Todo Colombia En Mudanzas Confiables,
+              atendemos con eficiencia. Nuestra vasta experiencia en traslados
+              entre Manizales y toda Colombia nos ha permitido formar un equipo
+              experto dedicado a cubrir esta ruta específica.
+            </p>
+            <div class="btn-container">
+              <a href="#section5" class="btn">Cotiza ya</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="section4" class="section">
+      <div class="left-side3">
+        <h2>Servicios adicionales de mudanzas</h2>
+        <p>
+          Al momento de mudarte, disponer de estos servicios especializados no
+          solo te permitirá ahorrar tiempo, sino que también te dará la
+          oportunidad de dedicarte a otras actividades.
+        </p>
+        <button onclick="location.href='#section5'">cotiza ya</button>
+      </div>
+      <div class="right-side3">
+        <h2>Empaque y Desempaque de Confianza</h2>
+        <p>
+          En Mudanzas Confiables, ofrecemos un servicio experto de empaque para
+          cada uno de tus bienes, asegurando que lleguen a su destino en óptimas
+          condiciones. También tienes la opción de solicitar nuestro servicio de
+          desempaque.
+        </p>
+        <ul class="service-points">
+          <li><span class="highlight">elementos de protección</span></li>
+          <li>
+            <span class="highlight"
+              >desinstalación e instalación de muebles</span
+            >
+          </li>
+          <li><span class="highlight">movimiento por fachada</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="section5" class="section">
+      <div class="half-column left-column">
+        <h2>Contacto</h2>
+        <form action="https://formsubmit.co/ivan249711@gmail.com" method="POST">
+          <label for="name">Nombre:</label>
+          <input type="text" id="name" name="name" required />
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="message">Mensaje:</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <input
+            type="hidden"
+            name="_subject"
+            value="Nuevo mensaje de tu sitio web"
+          />
+          <input type="hidden" name="_captcha" value="false" />
+          <input
+            type="hidden"
+            name="_next"
+            value="https://tu-sitio-web.com/gracias.html"
+          />
+
+          <button type="submit">Enviar</button>
+        </form>
+      </div>
+      <div class="half-column right-column">
+        <h2>Ubicación</h2>
+        <ul class="location-info">
+          <li>Dirección:</li>
+          <li>Ciudad: Manizales</li>
+          <li>País: Colombia</li>
+          <li>Correo: mimudanzasegurayconfiable@gmail.com</li>
+        </ul>
+        <img src="./logo.jfif" alt="Imagen de ubicación" />
+      </div>
+    </section>
+
+    <div class="chat-container">
+      <button class="chat-button" onclick="toggleChatOptions()"></button>
+      <div class="chat-options" id="chatOptions">
+        <div class="chat-banner">
+          <p>Bienvenido al Chat de WhatsApp</p>
+        </div>
+        <div class="chat-content">
+          <p id="welcomeMessage">¡Hola! ¿En qué puedo ayudarte hoy?</p>
+          <input
+            type="text"
+            id="userMessage"
+            placeholder="Escribe tu mensaje..."
+          />
+          <button class="send-button" onclick="sendMessage()">Enviar</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
